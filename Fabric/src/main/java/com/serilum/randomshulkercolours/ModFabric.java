@@ -1,7 +1,7 @@
 package com.serilum.randomshulkercolours;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.randomshulkercolours.events.ShulkerEvent;
 import com.serilum.randomshulkercolours.util.Reference;
 import net.fabricmc.api.ModInitializer;

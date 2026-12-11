@@ -1,7 +1,7 @@
 package com.serilum.randomshulkercolours.events;
 
-import com.natamus.collective.data.GlobalVariables;
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.data.GlobalVariables;
+import com.serilum.collective.functions.EntityFunctions;
 import com.serilum.randomshulkercolours.util.Reference;
 import com.serilum.randomshulkercolours.util.Util;
 import net.minecraft.world.entity.Entity;

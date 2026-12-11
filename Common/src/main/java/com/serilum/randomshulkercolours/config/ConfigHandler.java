@@ -1,6 +1,6 @@
 package com.serilum.randomshulkercolours.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.randomshulkercolours.util.Reference;
 
 import java.util.Arrays;

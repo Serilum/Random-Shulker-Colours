@@ -1,7 +1,7 @@
 package com.serilum.randomshulkercolours;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.randomshulkercolours.forge.config.IntegrateForgeConfig;
 import com.serilum.randomshulkercolours.forge.events.ForgeShulkerEvent;
 import com.serilum.randomshulkercolours.util.Reference;
